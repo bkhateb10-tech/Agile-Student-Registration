@@ -1,4 +1,3 @@
-```yaml
 name: Student Registration Tests
 
 on:
@@ -25,4 +24,4 @@ jobs:
 
       - name: Run automated tests
         run: pytest -v
-```
+
