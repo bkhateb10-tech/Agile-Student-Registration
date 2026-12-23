@@ -1,4 +1,4 @@
-```python
+
 import pytest
 from student import (
     add_student,
@@ -49,4 +49,4 @@ def test_list_students():
     result = list_students()
     assert len(result) == 1
     assert result[0]["name"] == "Sara"
-```
+
