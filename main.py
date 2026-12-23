@@ -1,4 +1,4 @@
-```python
+
 students = []
 
 def add_student(student_id, name, age, email):
@@ -80,4 +80,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-```
