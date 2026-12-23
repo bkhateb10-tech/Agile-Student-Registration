@@ -1,4 +1,4 @@
-```python
+
 students = []
 
 
@@ -30,4 +30,4 @@ def delete_student(student_id):
 
 def list_students():
     return students
-```
+
